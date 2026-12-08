@@ -139,7 +139,7 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
             <x>0</x>
             <y>0</y>
             <width>640</width>
-            <height>2046</height>
+            <height>2131</height>
            </rect>
           </property>
           <layout class="QVBoxLayout" name="liveLayout">
@@ -726,14 +726,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
               <property name="verticalSpacing">
                <number>10</number>
               </property>
-              <item row="2" column="0">
+              <item row="5" column="0">
                <widget class="QLabel" name="chargeSettingLabel">
                 <property name="text">
                  <string>Charge current</string>
                 </property>
                </widget>
               </item>
-              <item row="2" column="1">
+              <item row="5" column="1">
                <widget class="PyDMLabel" name="chargeSetting">
                 <property name="showUnits" stdset="0">
                  <bool>true</bool>
@@ -746,14 +746,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="3" column="0">
+              <item row="6" column="0">
                <widget class="QLabel" name="mainsLabel">
                 <property name="text">
                  <string>Mains mode</string>
                 </property>
                </widget>
               </item>
-              <item row="3" column="1">
+              <item row="6" column="1">
                <widget class="PyDMLabel" name="mains">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -763,14 +763,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="4" column="0">
+              <item row="7" column="0">
                <widget class="QLabel" name="batteryModeLabel">
                 <property name="text">
                  <string>Battery mode</string>
                 </property>
                </widget>
               </item>
-              <item row="4" column="1">
+              <item row="7" column="1">
                <widget class="PyDMLabel" name="batteryMode">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -780,14 +780,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="5" column="0">
+              <item row="8" column="0">
                <widget class="QLabel" name="outputLabel">
                 <property name="text">
                  <string>UPS output</string>
                 </property>
                </widget>
               </item>
-              <item row="5" column="1">
+              <item row="8" column="1">
                <widget class="PyDMLabel" name="output">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -797,14 +797,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="6" column="0">
+              <item row="9" column="0">
                <widget class="QLabel" name="chargerLabel">
                 <property name="text">
                  <string>Charger</string>
                 </property>
                </widget>
               </item>
-              <item row="6" column="1">
+              <item row="9" column="1">
                <widget class="PyDMLabel" name="charger">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -814,14 +814,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="7" column="0">
+              <item row="10" column="0">
                <widget class="QLabel" name="batteryPresentLabel">
                 <property name="text">
                  <string>Battery presence</string>
                 </property>
                </widget>
               </item>
-              <item row="7" column="1">
+              <item row="10" column="1">
                <widget class="PyDMLabel" name="batteryPresent">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -831,14 +831,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="8" column="0">
+              <item row="11" column="0">
                <widget class="QLabel" name="batCommLabel">
                 <property name="text">
                  <string>Battery communication</string>
                 </property>
                </widget>
               </item>
-              <item row="8" column="1">
+              <item row="11" column="1">
                <widget class="PyDMLabel" name="batComm">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -848,14 +848,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="9" column="0">
+              <item row="0" column="0">
                <widget class="QLabel" name="alarmLabel">
                 <property name="text">
                  <string>Battery alarm</string>
                 </property>
                </widget>
               </item>
-              <item row="9" column="1">
+              <item row="0" column="1">
                <widget class="PyDMLabel" name="alarm">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -865,14 +865,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="11" column="0">
+              <item row="1" column="0">
                <widget class="QLabel" name="deviceAlarmLabel">
                 <property name="text">
                  <string>UPS alarm</string>
                 </property>
                </widget>
               </item>
-              <item row="11" column="1">
+              <item row="1" column="1">
                <widget class="PyDMLabel" name="deviceAlarm">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -882,14 +882,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="12" column="0">
+              <item row="2" column="0">
                <widget class="QLabel" name="warningLabel">
                 <property name="text">
                  <string>Battery warning</string>
                 </property>
                </widget>
               </item>
-              <item row="12" column="1">
+              <item row="2" column="1">
                <widget class="PyDMLabel" name="warning">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
@@ -899,20 +899,37 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 </property>
                </widget>
               </item>
-              <item row="10" column="0">
+              <item row="4" column="0">
                <widget class="QLabel" name="fuseLabel">
                 <property name="text">
                  <string>Battery fuse</string>
                 </property>
                </widget>
               </item>
-              <item row="10" column="1">
+              <item row="4" column="1">
                <widget class="PyDMLabel" name="fuse">
                 <property name="alarmSensitiveContent" stdset="0">
                  <bool>true</bool>
                 </property>
                 <property name="channel" stdset="0">
                  <string>ca://${BASE}:BAT:MODULE:FUSE</string>
+                </property>
+               </widget>
+              </item>
+              <item row="3" column="0">
+               <widget class="QLabel" name="deviceWarningLabel">
+                <property name="text">
+                 <string>UPS warning</string>
+                </property>
+               </widget>
+              </item>
+              <item row="3" column="1">
+               <widget class="PyDMLabel" name="deviceWarning">
+                <property name="alarmSensitiveContent" stdset="0">
+                 <bool>true</bool>
+                </property>
+                <property name="channel" stdset="0">
+                 <string>ca://${BASE}:WARNING:DEVICE</string>
                 </property>
                </widget>
               </item>
@@ -937,7 +954,7 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
               <item row="2" column="0">
                <widget class="QLabel" name="opTimeLabel">
                 <property name="text">
-                 <string>Operation time</string>
+                 <string>Total operation time</string>
                 </property>
                </widget>
               </item>
@@ -957,7 +974,7 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
               <item row="4" column="0">
                <widget class="QLabel" name="startsLabel">
                 <property name="text">
-                 <string>Starts</string>
+                 <string>UPS Starts</string>
                 </property>
                </widget>
               </item>
@@ -991,7 +1008,7 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
               <item row="8" column="0">
                <widget class="QLabel" name="batTimeLabel">
                 <property name="text">
-                 <string>Battery time</string>
+                 <string>Total battery time</string>
                 </property>
                </widget>
               </item>
@@ -1027,7 +1044,7 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
               <item row="9" column="0">
                <widget class="QLabel" name="actualBatTimeLabel">
                 <property name="text">
-                 <string>Actual battery mode time</string>
+                 <string>Current battery time</string>
                 </property>
                </widget>
               </item>
@@ -1296,7 +1313,7 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
             <x>0</x>
             <y>0</y>
             <width>640</width>
-            <height>1155</height>
+            <height>1067</height>
            </rect>
           </property>
           <layout class="QVBoxLayout" name="settingsLayout">
@@ -1317,35 +1334,80 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                </widget>
               </item>
               <item row="0" column="1">
-               <widget class="PyDMLineEdit" name="localTempLow">
-                <property name="sizePolicy">
-                 <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
-                  <horstretch>0</horstretch>
-                  <verstretch>0</verstretch>
-                 </sizepolicy>
-                </property>
-                <property name="minimumSize">
-                 <size>
-                  <width>100</width>
-                  <height>0</height>
-                 </size>
-                </property>
-                <property name="toolTip">
-                 <string>Press Enter to set the IOC-only low limit in degC.</string>
-                </property>
-                <property name="styleSheet">
-                 <string notr="true">background-color: rgb(238, 238, 238)</string>
-                </property>
-                <property name="showUnits" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="alarmSensitiveContent" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="channel" stdset="0">
-                 <string>ca://${BASE}:BAT:TEMP:LOW</string>
-                </property>
-               </widget>
+               <layout class="QHBoxLayout" name="localTempLowCenterLayout">
+                <item>
+                 <spacer name="localTempLowLeftSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="PyDMLineEdit" name="localTempLow">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>100</width>
+                    <height>0</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="toolTip">
+                   <string>Press Enter to set the IOC-only low limit in degC.</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true"/>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:BAT:TEMP:LOW</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="localTempLowRightSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+               </layout>
               </item>
               <item row="1" column="0">
                <widget class="QLabel" name="localTempHighLabel">
@@ -1355,35 +1417,80 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                </widget>
               </item>
               <item row="1" column="1">
-               <widget class="PyDMLineEdit" name="localTempHigh">
-                <property name="sizePolicy">
-                 <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
-                  <horstretch>0</horstretch>
-                  <verstretch>0</verstretch>
-                 </sizepolicy>
-                </property>
-                <property name="minimumSize">
-                 <size>
-                  <width>100</width>
-                  <height>0</height>
-                 </size>
-                </property>
-                <property name="toolTip">
-                 <string>Press Enter to set the IOC-only high limit in degC.</string>
-                </property>
-                <property name="styleSheet">
-                 <string notr="true">background-color: rgb(238, 238, 238)</string>
-                </property>
-                <property name="showUnits" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="alarmSensitiveContent" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="channel" stdset="0">
-                 <string>ca://${BASE}:BAT:TEMP:HIGH</string>
-                </property>
-               </widget>
+               <layout class="QHBoxLayout" name="localTempHighCenterLayout">
+                <item>
+                 <spacer name="localTempHighLeftSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="PyDMLineEdit" name="localTempHigh">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>100</width>
+                    <height>0</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="toolTip">
+                   <string>Press Enter to set the IOC-only high limit in degC.</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:BAT:TEMP:HIGH</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="localTempHighRightSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+               </layout>
               </item>
               <item row="2" column="0">
                <widget class="QLabel" name="localUpsTempLowLabel">
@@ -1393,35 +1500,80 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                </widget>
               </item>
               <item row="2" column="1">
-               <widget class="PyDMLineEdit" name="localUpsTempLow">
-                <property name="sizePolicy">
-                 <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
-                  <horstretch>0</horstretch>
-                  <verstretch>0</verstretch>
-                 </sizepolicy>
-                </property>
-                <property name="minimumSize">
-                 <size>
-                  <width>100</width>
-                  <height>0</height>
-                 </size>
-                </property>
-                <property name="toolTip">
-                 <string>Press Enter to set the IOC-only UPS low limit in degC.</string>
-                </property>
-                <property name="styleSheet">
-                 <string notr="true">background-color: rgb(238, 238, 238)</string>
-                </property>
-                <property name="showUnits" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="alarmSensitiveContent" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="channel" stdset="0">
-                 <string>ca://${BASE}:TEMP:LOW</string>
-                </property>
-               </widget>
+               <layout class="QHBoxLayout" name="localUpsTempLowCenterLayout">
+                <item>
+                 <spacer name="localUpsTempLowLeftSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="PyDMLineEdit" name="localUpsTempLow">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>100</width>
+                    <height>0</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="toolTip">
+                   <string>Press Enter to set the IOC-only UPS low limit in degC.</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:TEMP:LOW</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="localUpsTempLowRightSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+               </layout>
               </item>
               <item row="3" column="0">
                <widget class="QLabel" name="localUpsTempHighLabel">
@@ -1431,35 +1583,80 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                </widget>
               </item>
               <item row="3" column="1">
-               <widget class="PyDMLineEdit" name="localUpsTempHigh">
-                <property name="sizePolicy">
-                 <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
-                  <horstretch>0</horstretch>
-                  <verstretch>0</verstretch>
-                 </sizepolicy>
-                </property>
-                <property name="minimumSize">
-                 <size>
-                  <width>100</width>
-                  <height>0</height>
-                 </size>
-                </property>
-                <property name="toolTip">
-                 <string>Press Enter to set the IOC-only UPS high limit in degC.</string>
-                </property>
-                <property name="styleSheet">
-                 <string notr="true">background-color: rgb(238, 238, 238)</string>
-                </property>
-                <property name="showUnits" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="alarmSensitiveContent" stdset="0">
-                 <bool>true</bool>
-                </property>
-                <property name="channel" stdset="0">
-                 <string>ca://${BASE}:TEMP:HIGH</string>
-                </property>
-               </widget>
+               <layout class="QHBoxLayout" name="localUpsTempHighCenterLayout">
+                <item>
+                 <spacer name="localUpsTempHighLeftSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="PyDMLineEdit" name="localUpsTempHigh">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>100</width>
+                    <height>0</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>16777215</height>
+                   </size>
+                  </property>
+                  <property name="toolTip">
+                   <string>Press Enter to set the IOC-only UPS high limit in degC.</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:TEMP:HIGH</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="localUpsTempHighRightSpacer">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Expanding</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+               </layout>
               </item>
              </layout>
             </widget>
@@ -1500,13 +1697,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings0Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CHARGE_CURRENT:SET_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings0Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 0.2 to 3 A.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -1516,19 +1735,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CHARGE_CURRENT:SET</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings0Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CHARGE_CURRENT:SET_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -1555,13 +1761,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings1Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:ABSORPTION_VOLTAGE_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings1Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 2.5 to 32 V.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -1571,19 +1799,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:ABSORPTION_VOLTAGE</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings1Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:ABSORPTION_VOLTAGE_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -1610,13 +1825,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings2Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:CHARGE_END_VOLTAGE_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings2Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 2.5 to 32 V.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -1626,19 +1863,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:CHARGE_END_VOLTAGE</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings2Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:CHARGE_END_VOLTAGE_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -1665,13 +1889,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings4Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:DISCHARGE_END_VOLTAGE_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings4Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1.8 to 24 V.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -1681,19 +1927,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:DISCHARGE_END_VOLTAGE</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings4Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:DISCHARGE_END_VOLTAGE_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -1720,13 +1953,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings5Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:INPUT_VOLTAGE_MIN_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings5Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1.8 to 30 V.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -1736,19 +1991,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:INPUT_VOLTAGE_MIN</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings5Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:INPUT_VOLTAGE_MIN_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -1775,13 +2017,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings6Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:INPUT_VOLTAGE_MAX_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings6Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 2 to 32 V.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -1791,19 +2055,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:INPUT_VOLTAGE_MAX</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings6Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:INPUT_VOLTAGE_MAX_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -1830,13 +2081,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings7Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:MAINS_RETURN_TIME_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings7Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 0 to 60 s.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -1846,19 +2119,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:MAINS_RETURN_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings7Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:MAINS_RETURN_TIME_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -1885,27 +2145,14 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
-                 <widget class="PyDMLineEdit" name="settings8Set">
-                  <property name="toolTip">
-                   <string>Press Enter to write. Range: 3 to 65535 s.</string>
-                  </property>
-                  <property name="styleSheet">
-                   <string notr="true">background-color: rgb(238, 238, 238)</string>
-                  </property>
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:BUFFER_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLabel" name="settings8Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
                   </property>
@@ -1917,91 +2164,16 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                  </widget>
                 </item>
-               </layout>
-              </item>
-              <item row="9" column="0">
-               <widget class="QLabel" name="settings9Label">
-                <property name="text">
-                 <string>Battery mode shutdown delay</string>
-                </property>
-               </widget>
-              </item>
-              <item row="9" column="1">
-               <layout class="QHBoxLayout" name="settings9Layout" stretch="1,1">
-                <property name="leftMargin">
-                 <number>0</number>
-                </property>
-                <property name="topMargin">
-                 <number>0</number>
-                </property>
-                <property name="rightMargin">
-                 <number>0</number>
-                </property>
-                <property name="bottomMargin">
-                 <number>0</number>
-                </property>
-                <item>
-                 <widget class="PyDMLineEdit" name="settings9Set">
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLineEdit" name="settings8Set">
                   <property name="toolTip">
-                   <string>Press Enter to write. Range: 5 to 65535 s.</string>
+                   <string>Press Enter to write. Range: 3 to 65535 s.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
                   </property>
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:SHUTDOWN_DELAY1</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings9Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:SHUTDOWN_DELAY1_RBV</string>
-                  </property>
-                 </widget>
-                </item>
-               </layout>
-              </item>
-              <item row="10" column="0">
-               <widget class="QLabel" name="settings12Label">
-                <property name="text">
-                 <string>PC mode shutdown time</string>
-                </property>
-               </widget>
-              </item>
-              <item row="10" column="1">
-               <layout class="QHBoxLayout" name="settings12Layout" stretch="1,1">
-                <property name="leftMargin">
-                 <number>0</number>
-                </property>
-                <property name="topMargin">
-                 <number>0</number>
-                </property>
-                <property name="rightMargin">
-                 <number>0</number>
-                </property>
-                <property name="bottomMargin">
-                 <number>0</number>
-                </property>
-                <item>
-                 <widget class="PyDMLineEdit" name="settings12Set">
-                  <property name="toolTip">
-                   <string>Press Enter to write. Range: 1 to 3600 s.</string>
-                  </property>
-                  <property name="styleSheet">
-                   <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2010,20 +2182,7 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                    <bool>true</bool>
                   </property>
                   <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:SHUTDOWN_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings12Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:SHUTDOWN_TIME_RBV</string>
+                   <string>ca://${BASE}:CONFIG:BUFFER_TIME</string>
                   </property>
                  </widget>
                 </item>
@@ -2050,13 +2209,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings15Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:BUFFER_READY_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings15Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 0 to 100 %.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2066,19 +2247,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:BUFFER_READY</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings15Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:BUFFER_READY_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2105,13 +2273,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="settings16Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:USABLE_CAPACITY_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="settings16Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 20 to 50 %.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2121,19 +2311,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:USABLE_CAPACITY</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="settings16Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:USABLE_CAPACITY_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2178,13 +2355,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds0Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:REPLACE_TIME_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds0Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 90 to 9125 days.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2194,19 +2393,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:REPLACE_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds0Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:REPLACE_TIME_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2233,13 +2419,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds1Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:ALARM:SOC_VOLTAGE_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds1Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 18 to 30 V.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2249,19 +2457,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:ALARM:SOC_VOLTAGE</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds1Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:ALARM:SOC_VOLTAGE_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2288,13 +2483,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds2Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:ALARM:SOC_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds2Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1 to 100 %.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2304,19 +2521,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:ALARM:SOC</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds2Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:ALARM:SOC_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2343,13 +2547,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds3Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:ALARM:SOC_TIME_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds3Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1 to 60 min.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2359,19 +2585,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:ALARM:SOC_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds3Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:ALARM:SOC_TIME_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2398,13 +2611,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds4Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:ALARM:SOH_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds4Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1 to 100 %.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2414,19 +2649,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:ALARM:SOH</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds4Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:ALARM:SOH_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2453,13 +2675,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds5Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:ALARM:SOH_TIME_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds5Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 30 to 365 days.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2469,19 +2713,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:ALARM:SOH_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds5Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:ALARM:SOH_TIME_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2508,13 +2739,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds6Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:WARNING:SOC_VOLTAGE_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds6Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 18 to 30 V.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2524,19 +2777,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:WARNING:SOC_VOLTAGE</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds6Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:WARNING:SOC_VOLTAGE_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2563,13 +2803,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds7Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:WARNING:SOC_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds7Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1 to 100 %.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2579,19 +2841,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:WARNING:SOC</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds7Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:WARNING:SOC_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2618,13 +2867,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds8Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:WARNING:SOC_TIME_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds8Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1 to 60 min.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2634,19 +2905,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:WARNING:SOC_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds8Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:WARNING:SOC_TIME_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2673,13 +2931,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds9Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:WARNING:SOH_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds9Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 1 to 100 %.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2689,19 +2969,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:WARNING:SOH</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds9Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:WARNING:SOH_RBV</string>
                   </property>
                  </widget>
                 </item>
@@ -2728,13 +2995,35 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                 <property name="bottomMargin">
                  <number>0</number>
                 </property>
-                <item>
+                <item alignment="Qt::AlignHCenter">
+                 <widget class="PyDMLabel" name="thresholds10Readback">
+                  <property name="styleSheet">
+                   <string notr="true">border: none;</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="showUnits" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="alarmSensitiveContent" stdset="0">
+                   <bool>true</bool>
+                  </property>
+                  <property name="channel" stdset="0">
+                   <string>ca://${BASE}:CONFIG:WARNING:SOH_TIME_RBV</string>
+                  </property>
+                 </widget>
+                </item>
+                <item alignment="Qt::AlignHCenter">
                  <widget class="PyDMLineEdit" name="thresholds10Set">
                   <property name="toolTip">
                    <string>Press Enter to write. Range: 30 to 365 days.</string>
                   </property>
                   <property name="styleSheet">
                    <string notr="true">background-color: rgb(238, 238, 238)</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
                   </property>
                   <property name="showUnits" stdset="0">
                    <bool>true</bool>
@@ -2744,19 +3033,6 @@ PyDMLineEdit { color: rgb(35, 35, 35); background-color: rgb(238, 238, 238); }</
                   </property>
                   <property name="channel" stdset="0">
                    <string>ca://${BASE}:CONFIG:WARNING:SOH_TIME</string>
-                  </property>
-                 </widget>
-                </item>
-                <item>
-                 <widget class="PyDMLabel" name="thresholds10Readback">
-                  <property name="showUnits" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="alarmSensitiveContent" stdset="0">
-                   <bool>true</bool>
-                  </property>
-                  <property name="channel" stdset="0">
-                   <string>ca://${BASE}:CONFIG:WARNING:SOH_TIME_RBV</string>
                   </property>
                  </widget>
                 </item>

@@ -95,6 +95,6 @@ file upsStatus.template {
     { "WARNING:EXTERNAL_CHARGER", "External charger disabled", "WARNING:CODE", 28, "OK", "WARNING", "MINOR" }
     { "WARNING:CAPACITY_TEST", "Battery capacity test active", "WARNING:CODE", 29, "OK", "WARNING", "MINOR" }
 }
-file upsStatusEnums.template {
+file upsStatusDecoders.template {
     { }
 }
